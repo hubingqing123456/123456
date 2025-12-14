@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: '微软雅黑', sans-serif;
+        }
+
+        /* 头部样式 */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+
+        header nav a:hover {
+            color: #3498db;
+        }
+
+        /* 主体容器 */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            display: flex;
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        /* 博客内容区 */
+        .blog-content {
+            flex: 3;
+        }
+
+        .blog-post {
+            background: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .blog-post:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-post h2 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .post-meta {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .blog-post p {
+            line-height: 1.6;
+            color: #34495e;
+            margin-bottom: 20px;
+        }
+
+        .read-more {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .read-more:hover {
+            background-color: #2980b9;
+        }
+
+        /* 侧边栏 */
+        .sidebar {
+            flex: 1;
+        }
+
+        .sidebar-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+
+        .sidebar-card h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .sidebar-card ul {
+            list-style: none;
+        }
+
+        .sidebar-card li {
+            margin-bottom: 10px;
+        }
+
+        .sidebar-card a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .sidebar-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* 搜索框 */
+        #search-input {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        #search-btn {
+            padding: 8px 15px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        #search-btn:hover {
+            background-color: #1a252f;
+        }
+
+        /* 页脚 */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部 -->
+    <header>
+        <h1>我的个人博客</h1>
+        <nav>
+            <a href="#">首页</a>
+            <a href="#">个人爱好</a>
+            <a href="#">生活随笔</a>
+            <a href="#">关于我</a>
+        </nav>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="container">
+        <!-- 博客内容区 -->
+        <div class="blog-content">
+            <article class="blog-post">
+                <h2>个人信息</h2>
+                <p>名字：胡冰清</p>
+                <p>性别：男</p>
+                <p>学历：本科</p>
+                <p>专业：数据科学与大数据技术4班</p>
+                <p>电话：18908561239</p>
+                <p>邮箱：1583565180@qq.com</p>
+                <p>学校：时珍学院</p>
+                <p>学号：23170404023</p>
+                <a href="#" class="read-more">阅读更多</a>
+            </article>
+
+            <article class="blog-post">
+                <h2>个人爱好</h2>
+                <p>我性格开朗，办事稳重善于思考，自学能力强，专业知识扎实，积极参加校园的各种文体活动，参加社会实践。我喜欢打羽毛球，乒乓球，强身健体。我兴趣广泛，爱好体育、绘画，积极参加各类竞赛，获得各类奖项。假期时间参加英语培训班。经过高中三年的学习，相信我我一定在德智体各项中得到很好的发展</p>
+                <a href="#" class="read-more">阅读更多</a>
+            </article>
+
+            <article class="blog-post">
+                <h2>我的编程学习之路</h2>
+                <div class="post-meta">发布时间：2024-12-28 | 分类：生活随笔</div>
+                <p>从零基础到能够独立开发小项目，我走过了不少弯路。这篇文章记录了我的学习方法、遇到的问题以及解决思路，希望能给正在学习编程的你一些参考...</p>
+                <a href="#" class="read-more">阅读更多</a>
+            </article>
+        </div>
+
+        <!-- 侧边栏 -->
+        <div class="sidebar">
+            <!-- 搜索框 -->
+            <div class="sidebar-card">
+                <h3>搜索文章</h3>
+                <input type="text" id="search-input" placeholder="输入关键词搜索...">
+                <button id="search-btn">搜索</button>
+            </div>
+
+            <!-- 热门文章 -->
+            <div class="sidebar-card">
+                <h3>热门文章</h3>
+                <ul>
+                    <li><a href="#">HTML+CSS 入门教程</a></li>
+                    <li><a href="#">JavaScript 交互效果实战</a></li>
+                    <li><a href="#">Git 常用命令总结</a></li>
+                    <li><a href="#">VS Code 高效插件推荐</a></li>
+                </ul>
+            </div>
+
+            <!-- 分类导航 -->
+            <div class="sidebar-card">
+                <h3>文章分类</h3>
+                <ul>
+                    <li><a href="#">前端技术</a></li>
+                    <li><a href="#">后端开发</a></li>
+                    <li><a href="#">生活随笔</a></li>
+                    <li><a href="#">工具推荐</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2025 我的个人博客 | 保留所有权利</p>
+    </footer>
+
+    <!-- JavaScript 交互 -->
+    <script>
+        // 搜索功能
+        const searchBtn = document.getElementById('search-btn');
+        const searchInput = document.getElementById('search-input');
+        const blogPosts = document.querySelectorAll('.blog-post');
+
+        searchBtn.addEventListener('click', function() {
+            const keyword = searchInput.value.trim().toLowerCase();
+            if (!keyword) {
+                alert('请输入搜索关键词！');
+                return;
+            }
+
+            let hasResult = false;
+            blogPosts.forEach(post => {
+                const title = post.querySelector('h2').textContent.toLowerCase();
+                const content = post.querySelector('p').textContent.toLowerCase();
+                const meta = post.querySelector('.post-meta').textContent.toLowerCase();
+
+                if (title.includes(keyword) || content.includes(keyword) || meta.includes(keyword)) {
+                    post.style.display = 'block';
+                    hasResult = true;
+                } else {
+                    post.style.display = 'none';
+                }
+            });
+
+            if (!hasResult) {
+                alert('未找到相关文章！');
+                // 恢复显示所有文章
+                blogPosts.forEach(post => post.style.display = 'block');
+            }
+        });
+
+        // 回车触发搜索
+        searchInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                searchBtn.click();
+            }
+        });
+
+        // 文章点击效果（可选）
+        blogPosts.forEach(post => {
+            post.addEventListener('click', function() {
+                // 这里可以跳转到文章详情页，示例中仅提示
+                const title = this.querySelector('h2').textContent;
+                console.log(`点击了文章：${title}`);
+            });
+        });
+    </script>
+</body>
+</html>
